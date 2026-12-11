@@ -22,7 +22,7 @@ public class Fuego : MonoBehaviour
         luz.enabled = false;
     }
  
-    // La llama el evento "Al Iniciar Emergencia" del GestorEmergencia.
+    // La llama el evento "Al Iniciar Emergencia" del GestorEmergencia.Cambioes minimos
     public void Encender()
     {
         encendido = true;
