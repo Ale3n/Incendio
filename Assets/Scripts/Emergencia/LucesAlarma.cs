@@ -9,6 +9,8 @@ public class LucesAlarma : MonoBehaviour
     [SerializeField] float velocidad = 2f;
     [SerializeField] float intendidadSolEmergencia = 0.4f;
     [SerializeField] float intensidadCieloEmergencia = 0.3f;
+        // NUEVO: sonido de alarma
+    [SerializeField] AudioSource sonidoAlarma;
 
     bool activas;
 
@@ -31,6 +33,11 @@ public class LucesAlarma : MonoBehaviour
         foreach (Light luz in luces)
         {
             luz.enabled = true;
+        }
+        // NUEVO: reproducir sonido de alarma
+        if (sonidoAlarma != null && !sonidoAlarma.isPlaying)
+        {
+            sonidoAlarma.Play();
         }
     }
 
