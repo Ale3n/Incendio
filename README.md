@@ -29,7 +29,7 @@ Simulacro de incendio en primera persona hecho en Unity, ambientado en la FICCT.
 
 ## Resultados
 
-Al terminar el simulacro se muestra una pantalla con las personas salvadas, las que no se salvaron, el tiempo utilizado, el puntaje final y si el simulacro fue un **éxito** o un **fracaso**. El simulacro es exitoso solo si el jugador llega a la zona segura y alcanza el puntaje mínimo.
+Al terminar el simulacro se muestra una pantalla con las personas salvadas, las que no se salvaron, el tiempo utilizado, el puntaje final y si el simulacro fue un **éxito** o un **fracaso**. El simulacro es exitoso solo si el jugador llega a la zona segura.
 
 ---
 
