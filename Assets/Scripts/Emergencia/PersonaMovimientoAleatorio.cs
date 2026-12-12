@@ -35,15 +35,17 @@ public class PersonaMovimientoAleatorio : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning(
-                "La persona no está sobre el NavMesh: " + name
-            );
+            Debug.LogWarning("Persona fuera del NavMesh: " + name);
         }
     }
 
     void Update()
     {
         if (evacuando || !agente.enabled || !agente.isOnNavMesh)
+            return;
+
+        if (personaEvacuando != null &&
+            personaEvacuando.EstaDetenidaEnPuntoEncuentro)
             return;
 
         if (agente.pathPending)
@@ -96,6 +98,12 @@ public class PersonaMovimientoAleatorio : MonoBehaviour
         siguienteMovimiento = Time.time + 1f;
     }
 
+    // Bloquea definitivamente el movimiento aleatorio.
+    public void BloquearMovimientoAleatorio()
+    {
+        evacuando = true;
+    }
+
     public void IniciarEvacuacion()
     {
         if (evacuando)
@@ -106,12 +114,6 @@ public class PersonaMovimientoAleatorio : MonoBehaviour
         if (personaEvacuando != null)
         {
             personaEvacuando.Evacuar();
-        }
-        else
-        {
-            Debug.LogWarning(
-                "No se encontró PersonaEvacuando en: " + name
-            );
         }
     }
 }

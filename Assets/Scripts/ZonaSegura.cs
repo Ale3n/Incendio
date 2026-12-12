@@ -1,16 +1,27 @@
+
 using UnityEngine;
 
 public class ZonaSegura : MonoBehaviour
 {
     void OnTriggerEnter(Collider other)
     {
-        var persona = other.GetComponentInParent<PersonaEvacuando>();
-        if (persona != null)
+        // Detectar personas que están evacuando.
+        PersonaEvacuando persona =
+            other.GetComponentInParent<PersonaEvacuando>();
+
+        if (persona != null && !persona.EstaDetenidaEnPuntoEncuentro)
         {
-            GameManager.Instancia.PersonaSalvada(persona);
+            persona.DetenerEnPuntoEncuentro();
             return;
         }
-        if (other.GetComponentInParent<ControladorPrimeraPersona>() != null)
+
+        // Detectar al jugador.
+        ControladorPrimeraPersona jugador =
+            other.GetComponentInParent<ControladorPrimeraPersona>();
+
+        if (jugador != null && GameManager.Instancia != null)
+        {
             GameManager.Instancia.Terminar(true);
+        }
     }
 }
