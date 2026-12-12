@@ -41,7 +41,7 @@ Al terminar el simulacro se muestra una pantalla con las personas salvadas, las 
 - **Colisiones y límites:** `LimiteEscenario.cs` evita que el jugador salga del escenario.
 
 ### 2. Personas en movimiento
-- **Evacuación:** `PersonaEvacuando.cs` usa un `NavMeshAgent` que lleva a cada persona hasta el punto de encuentro cuando se presiona la F.
+- **Evacuación:** `PersonaEvacuando.cs` usa un `NavMeshAgent` que lleva a cada persona hasta el punto de encuentro cuando se presiona la `F`.
 - **Actividad antes de la alarma:** `PersonaMovimientoAleatorio.cs` hace que cada persona camine entre destinos aleatorios sobre el `NavMesh`, con pausas de 1 a 3 segundos. Al activarse la evacuacion, este movimiento se bloquea.
 - **Conteo de personas:** `GameManager.cs` busca automáticamente todas las personas de la escena y lleva la cuenta de las salvadas.
 
