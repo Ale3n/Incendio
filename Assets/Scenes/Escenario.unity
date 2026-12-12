@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &2559278 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1214853890}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &16741186
 Mesh:
   m_ObjectHideFlags: 0
@@ -3275,6 +3280,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &96263895 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 176680795}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &98768244
 Mesh:
   m_ObjectHideFlags: 0
@@ -5543,6 +5553,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &116153577 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1479281582}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &127555095
 Mesh:
   m_ObjectHideFlags: 0
@@ -6977,6 +6992,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &152210340 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 732635508}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &152445158
 Mesh:
   m_ObjectHideFlags: 0
@@ -8718,13 +8738,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 176680801}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &176680796 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 176680795}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &176680801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96263895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1 &181451493
 GameObject:
   m_ObjectHideFlags: 0
@@ -10780,7 +10819,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 595842150}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &237747205 stripped
 Transform:
@@ -14374,7 +14416,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2011296990}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &282612794 stripped
 Transform:
@@ -15937,7 +15982,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1261828047}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &308541575 stripped
 Transform:
@@ -17332,7 +17380,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1117780208}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &328411350 stripped
 Transform:
@@ -18368,6 +18419,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &341942882 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1383286270}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &342197553
 Mesh:
   m_ObjectHideFlags: 0
@@ -19822,7 +19878,7 @@ Transform:
   m_GameObject: {fileID: 376258504}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.367, y: -1.552, z: 1.723}
+  m_LocalPosition: {x: -3.367, y: -1.552, z: 1.4}
   m_LocalScale: {x: 0.35, y: 0.65, z: 0.35}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19915,7 +19971,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: eb2fb0cafd86e2b47b9e5fda3d8864c4, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -22181,6 +22237,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 679086113}
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 679086118}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &434110395 stripped
 Transform:
@@ -31378,6 +31437,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 330585546}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!1 &509312890 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1860285843}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &509750213
 Mesh:
   m_ObjectHideFlags: 0
@@ -34758,7 +34822,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1232541744}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!43 &565818762
 Mesh:
@@ -37117,6 +37184,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &595842145 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 237747204}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &595842150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 595842145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &599957684
 Mesh:
   m_ObjectHideFlags: 0
@@ -40687,6 +40775,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1844490626208854062, guid: 93114d2dc09ec28418f839117749687c, type: 3}
   m_PrefabInstance: {fileID: 2043032331}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &667690342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1070136336}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &674292811
 Mesh:
   m_ObjectHideFlags: 0
@@ -40887,12 +40980,28 @@ CapsuleCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 2
   m_Radius: 0.3
   m_Height: 1.8
   m_Direction: 1
   m_Center: {x: 0, y: 0.9, z: 0}
+--- !u!114 &679086118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679086109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1001 &681226526
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -42974,6 +43083,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1860285843}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &716448566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509312890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &719506363
 Mesh:
   m_ObjectHideFlags: 0
@@ -43932,7 +44057,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1010109534}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!43 &743306582
 Mesh:
@@ -47799,7 +47927,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1996504278}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!43 &832074104
 Mesh:
@@ -56723,6 +56854,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 732635508}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1010109534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 152210340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1 &1010335358
 GameObject:
   m_ObjectHideFlags: 0
@@ -59855,6 +60002,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1063435159 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1470173573}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1068705155
 GameObject:
   m_ObjectHideFlags: 0
@@ -60270,7 +60422,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1374531623}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!43 &1070260120
 Mesh:
@@ -63301,6 +63456,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1117780203 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 328411349}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1117780208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1117780203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1 &1119029073
 GameObject:
   m_ObjectHideFlags: 0
@@ -67864,7 +68040,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1738820214}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!43 &1217781916
 Mesh:
@@ -68400,6 +68579,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1232541739 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 565651832}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1232541744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1232541739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1001 &1235379287
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -68527,7 +68727,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
-      value: Persona 1 (6)
+      value: PersonaAtrapada3
       objectReference: {fileID: 0}
     - target: {fileID: 6595470218623786161, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
@@ -70590,6 +70790,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1261828042 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 308541574}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1261828047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1261828042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &1268183806
 Mesh:
   m_ObjectHideFlags: 0
@@ -77594,6 +77815,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1070136336}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1374531623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 667690342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &1375220117
 Mesh:
   m_ObjectHideFlags: 0
@@ -79264,13 +79501,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1383286276}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &1383286271 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1383286270}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1383286276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 341942882}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &1390474537
 Mesh:
   m_ObjectHideFlags: 0
@@ -80774,13 +81030,32 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1470173579}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &1470173574 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1470173573}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1470173579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1063435159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1 &1470751792
 GameObject:
   m_ObjectHideFlags: 0
@@ -81019,13 +81294,53 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1479281588}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!4 &1479281583 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1479281582}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1479281588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 116153577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
+--- !u!1 &1480328847 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 5619532260251786215}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1480328852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1480328847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &1484192535
 Mesh:
   m_ObjectHideFlags: 0
@@ -82556,7 +82871,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
-      value: Persona 1 (4)
+      value: PersonaAtrapada1
       objectReference: {fileID: 0}
     - target: {fileID: 6595470218623786161, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
@@ -83550,6 +83865,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1539810634 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 1660881265}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1539810639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1539810634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &1540186465
 Mesh:
   m_ObjectHideFlags: 0
@@ -91820,7 +92156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
-      value: Persona 1 (5)
+      value: PersonaAtrapada2
       objectReference: {fileID: 0}
     - target: {fileID: 6595470218623786161, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
       propertyPath: m_Name
@@ -96209,7 +96545,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1539810639}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!1001 &1662572140
 PrefabInstance:
@@ -100630,6 +100969,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 1214853890}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1738820214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2559278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1001 &1743102344
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -107494,6 +107849,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1842286039 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 826940295}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &1848320317
 Mesh:
   m_ObjectHideFlags: 0
@@ -108164,7 +108524,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 716448566}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!1 &1862513687
 GameObject:
@@ -116251,6 +116614,22 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6031824562801559817, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
   m_PrefabInstance: {fileID: 826940295}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1996504278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1842286039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!1 &1997443548
 GameObject:
   m_ObjectHideFlags: 0
@@ -117216,6 +117595,27 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &2011296985 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+  m_PrefabInstance: {fileID: 282612793}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2011296990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011296985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fabc5b56c7461c42be929b3109eb04c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersonaMovimientoAleatorio
+  radioMovimiento: 4
+  esperaMinima: 1
+  esperaMaxima: 3
+  distanciaLlegada: 0.5
 --- !u!43 &2013126486
 Mesh:
   m_ObjectHideFlags: 0
@@ -126468,7 +126868,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6491527460727165950, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1480328852}
   m_SourcePrefab: {fileID: 100100000, guid: 7fc405d0ff331f049be5aaf18222ddf3, type: 3}
 --- !u!1001 &5736243264522620693
 PrefabInstance:

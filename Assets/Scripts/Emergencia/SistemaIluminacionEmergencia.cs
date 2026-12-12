@@ -19,7 +19,7 @@ public class SistemaIluminacionEmergencia : MonoBehaviour
         {
             if (luz != null)
             {
-                luz.enabled = false;
+                luz.enabled = false; 
             }
         }
 
