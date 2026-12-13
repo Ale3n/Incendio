@@ -3,6 +3,9 @@
 ## Video demostracion corto
 [Video youtube][https://youtu.be/DkBnWqMjf6c]
 
+## Link al ejecutable
+https://drive.google.com/file/d/1Dsrigy0MH6sRp7lTW6nuY0vOEI-qw1xt/view?usp=sharing
+
 Simulacro de incendio en primera persona hecho en Unity, ambientado en la FICCT. El jugador debe moverse por el edificio durante una emergencia, apagar fuegos pequeños, rescatar a personas atrapadas y llegar al punto de encuentro antes de que el fuego lo impida.
 
 ## Cómo jugar
